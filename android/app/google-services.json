@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47634340047",
+    "project_id": "akagaliconnect",
+    "storage_bucket": "akagaliconnect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47634340047:android:43652907c1c0fa431dbfba",
+        "android_client_info": {
+          "package_name": "com.example.akagaliconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuxPaFtbcjNGj4jvuSeGjDztjYZJibKaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
